@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-brand: #a5511d;
+  --color-brand-dark: #87410f;
+  --color-brand-light: #f4e3d7;
+  --color-ink: #111111;
+  --color-mist: #f8fcff;
+  --font-sans: var(--font-familjen), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+}
+
+/* Dotted rule with a dot cap, used as a divider in the design */
+.dotted-rule {
+  background-image: radial-gradient(circle, var(--color-brand) 1px, transparent 1.4px);
+  background-size: 4px 4px;
+  background-repeat: repeat-x;
+  background-position: center;
+  height: 4px;
+}
